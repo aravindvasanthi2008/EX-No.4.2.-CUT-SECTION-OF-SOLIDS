@@ -1,5 +1,5 @@
 # EX No.4.2. CUT SECTION OF SOLIDS
-## DATE:
+
 
 ## AIM: 
 To create the solid model from given drawing and section the solid model
@@ -11,40 +11,103 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
 
-![image](https://user-images.githubusercontent.com/113594316/198826239-a3d6ffd5-d409-46b0-ba88-3312e89e9834.png)
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+1. Open Autodesk Fusion 360 and select New Design.
 
-![image](https://user-images.githubusercontent.com/113594316/198826244-f377f387-16af-4f89-a57d-1808083ce178.png)
 
-5.	Use inspect feature to measure the dimensions of sketch.
+   <img width="1027" height="652" alt="Screenshot 2026-11-16 100034" src="https://github.com/user-attachments/assets/7ba45250-82c3-476e-b520-a3c7e9f6c1d5" />
 
-![image](https://user-images.githubusercontent.com/113594316/198826250-0e2f4985-18d7-4a07-8b1e-9c9fab11ea41.png)
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+3. Click on Create Sketch and select the XZ Plane.
 
-![image](https://user-images.githubusercontent.com/113594316/198826257-ccfcfd0c-040a-459e-bb9f-93c375f9177f.png)
 
-7.Use extrude option to convert 3D model from sketch
+<img width="402" height="333" alt="Screenshot 2026-11-16 100237" src="https://github.com/user-attachments/assets/dd65ca12-9fd0-4a70-859d-6daa26337512" />
 
-![image](https://user-images.githubusercontent.com/113594316/198826270-d55912b8-0a02-4b36-acb2-02e9b4b328fd.png)
 
- 8.Use revolve option to convert 2D to 3D.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198826282-7a4844a8-0cb2-4573-8940-9a60356b7d04.png)
+4. Draw a vertical Construction Line at the centre. This line will be used as the axis of rotation.
 
-## INPUT:
 
-![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
+<img width="745" height="512" alt="Screenshot 2026-11-16 091119" src="https://github.com/user-attachments/assets/f0077fee-14ff-4c92-b1d5-cdf851766f6d" />
+
+
+5. Using the Line and Arc tools draw half of the wine glass side profile
+
+
+<img width="337" height="401" alt="Screenshot 2026-11-17 204031" src="https://github.com/user-attachments/assets/9644e097-671d-40f2-b9b4-47ce498a8e3b" />
+
+6.  Draw a stem.
+
+
+<img width="172" height="197" alt="Screenshot 2026-11-17 204234" src="https://github.com/user-attachments/assets/5b56120f-12d7-4945-a3a6-7cea78a0cfef" />
+
+
+7.  Draw the base with correct dimension.
+
+
+<img width="252" height="37" alt="Screenshot 2026-12-06 091352" src="https://github.com/user-attachments/assets/25fcf982-9605-4b23-8fb2-658facc71f16" />
+
+
+8. Use the Sketch Dimension (D) tool to enter the dimensions according to the given drawing.
+
+9. Draw the outer and inner curved portions of the bowl using the Arc Tool and maintain the required wall thickness.
+
+10. Complete the stem by drawing two parallel lines connecting the bowl and the base.
+
+
+<img width="335" height="542" alt="Screenshot 2026-11-17 203656" src="https://github.com/user-attachments/assets/9404613f-d075-45ee-9c36-2eb97b290f54" />
+
+
+11. Draw the base using straight lines and arcs, maintaining the given dimensions.
+
+12. Make sure the complete side profile is a closed sketch.
+
+13. Mirror the sketch.
+
+14. Click Finish Sketch to complete the 2D profile and exclude.
+
+
+<img width="437" height="408" alt="Screenshot 2026-11-16 110424" src="https://github.com/user-attachments/assets/91807867-f4d0-4fe8-93fd-aaea25d20aa4" />
+
+
+
+
+15. Go to Create → Revolve and select the closed profile.
+
+
+<img width="647" height="533" alt="Screenshot 2026-11-17 203744" src="https://github.com/user-attachments/assets/380658c8-cd7c-4ab8-a9cb-51c7a431190f" />
+
+
+15. Select the vertical construction line as the Axis and set the angle to 360°.
+
+16. Click OK to generate the 3D wine glass model.
+
+17. Apply Fillet to the required edges to make the glass edges smooth.
+
+
+<img width="776" height="567" alt="Screenshot 2026-11-22 121717" src="https://github.com/user-attachments/assets/eb61365d-8ba8-4818-a935-d92595f27228" />
+
+
+19. Create drawing file.
+
+
+<img width="305" height="375" alt="Screenshot 2026-11-17 204310" src="https://github.com/user-attachments/assets/d70460dd-ce3b-45e6-9ac0-93b54768478d" />
+
+
+
 
 ## OUTPUT:
 
 
+<img width="682" height="621" alt="Screenshot 2026-11-13 190352" src="https://github.com/user-attachments/assets/fc914406-60f9-42d3-a5a0-79710bbca93c" />
+
+
+<img width="966" height="701" alt="Screenshot 2026-11-15 170649" src="https://github.com/user-attachments/assets/facafa4d-0413-41b3-b83d-6922c900ee7d" />
+
+
+
+
 ## RESULT:
-Thus, the cut section for solid model is created.
+This has been drawn using Autodesk Fusion 360 tool.
 
 
